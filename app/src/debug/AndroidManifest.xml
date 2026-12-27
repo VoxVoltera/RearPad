@@ -6,7 +6,7 @@
             android:name=".debug.DebugSettingsReceiver"
             android:exported="true">
             <intent-filter>
-                <action android:name="local.rearpad.DEBUG_SET_SETTINGS" />
+                <action android:name="com.voxvoltera.rearpad.DEBUG_SET_SETTINGS" />
             </intent-filter>
         </receiver>
     </application>

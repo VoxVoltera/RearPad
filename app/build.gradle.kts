@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "local.rearpad"
+    namespace = "com.voxvoltera.rearpad"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "local.rearpad"
+        applicationId = "com.voxvoltera.rearpad"
         minSdk = 34
         targetSdk = 36
         versionCode = 2
