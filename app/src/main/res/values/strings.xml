@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_label">Cover touchpad</string>
+    <string name="service_description">Turns the cover screen into a touchpad for the main screen. Needs Shizuku to wake the cover.</string>
+</resources>
